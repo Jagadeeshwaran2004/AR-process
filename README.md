@@ -37,3 +37,45 @@ Escalate issues if needed to get reimbursement.
 5. Patient Collections
 Handle unpaid patient balances.
 Send bills, reminders, and coordinate payment plans if required.
+
+
+Key AR Concepts
+
+1. Aging Report (AR Aging)
+
+Shows how long a claim has been unpaid.
+Categories:
+0–30 days
+31–60 days
+61–90 days
+90+ days
+
+Important because older claims are harder to collect.
+
+2. Days in AR
+
+Measures how quickly a provider gets paid.
+Formula (basic idea):
+Total AR ÷ Average daily charges
+ Lower days = better performance.
+
+3. Clean Claim
+
+A claim submitted without errors.
+Gets processed quickly and paid on time.
+
+4. Denial Codes
+
+Codes given by insurers explaining why a claim is denied.
+Example:
+CO-16 → Missing information
+CO-18 → Duplicate claim
+AR team must understand and fix based on these codes.
+
+5. Write-Offs / Adjustments
+
+Amounts that cannot be collected.
+
+Types:
+Contractual write-off (as per insurance agreement)
+Bad debt (patient didn’t pay)
