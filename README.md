@@ -1,5 +1,4 @@
 # AR-process
-we will dicussing AR Process
 
 **What is AR (Accounts Receivable) in Medical Coding?**
 AR refers to the money owed to a healthcare provider by insurance companies or patients for services rendered. It's a key part of the revenue cycle management (RCM) process.
