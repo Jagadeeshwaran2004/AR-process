@@ -85,6 +85,9 @@ Bad debt (patient didn’t pay)
 
 # **Denial Management in Healthcare RCM**
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d91cda16-8515-4d09-b036-3c5c5997cbb3" />
+
+
 1. Introduction
 
 Denial Management is an important process in Healthcare Revenue Cycle Management (RCM). It involves identifying, analyzing, correcting, and resolving medical insurance claims that have been denied or partially denied by insurance companies (payers).
