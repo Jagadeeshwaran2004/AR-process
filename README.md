@@ -83,7 +83,7 @@ Bad debt (patient didn’t pay)
 
 ===================
 
-**Denial Management in Healthcare RCM**
+# **Denial Management in Healthcare RCM**
 
 1. Introduction
 
