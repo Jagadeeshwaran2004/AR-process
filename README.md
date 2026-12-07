@@ -1,9 +1,11 @@
 # AR-process
 
 **What is AR (Accounts Receivable) in Medical Coding?**
+
 AR refers to the money owed to a healthcare provider by insurance companies or patients for services rendered. It's a key part of the revenue cycle management (RCM) process.
 
 **Role of AR in Medical Coding and Billing**:
+
 After coding and submitting claims to insurance companies, the AR team tracks those claims to ensure they are paid.
 
 If claims are denied or delayed, the AR team investigates, follows up, and resubmits if necessary.
@@ -27,14 +29,17 @@ Correct the errors and resubmit claims.
 Prevent future denials by identifying patterns.
 
 3. Payment Posting
+
 Record payments received from insurance companies or patients.
 Update the system with paid amounts, adjustments, and balances.
 
 4. Follow-Up
+
 Contact insurance companies for delayed or unpaid claims.
 Escalate issues if needed to get reimbursement.
 
 5. Patient Collections
+
 Handle unpaid patient balances.
 Send bills, reminders, and coordinate payment plans if required.
 
