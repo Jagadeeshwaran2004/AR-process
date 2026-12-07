@@ -428,4 +428,3 @@ F. Timely Filing Issues
 
  Knowledge of medical terminology, healthcare billing, Excel, SQL, and analytical problem-solving can help candidates prepare for entry-level healthcare operations, AR, RCM, and denial management positions.
 
-Note: This document is for educational and interview-preparation purposes. Actual claim handling must follow the applicable payer requirements, organizational procedures, and regulatory rules.
